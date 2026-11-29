@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=ClariPixel
+GenericName=Photo Upscaler
+Comment=Enlarge photos with Kandinsky ImageSR
+Exec=claripixel %f
+Icon=claripixel
+Terminal=false
+Categories=Graphics;Photography;
+Keywords=photo;upscale;resolution;Kandinsky;enhance;
+MimeType=image/jpeg;image/png;image/webp;
+StartupWMClass=claripixel
